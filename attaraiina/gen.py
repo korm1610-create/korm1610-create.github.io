@@ -163,7 +163,7 @@ KYOZAI = [
 ]
 
 HON = [
- (T("やさしい読みもの（多読）","Graded readers","쉬운 읽을거리(다독)","简单读物（多读）"), T("入門〜初級","Beginner","입문〜초급","入门〜初级"), [
+ (T("多読におすすめの本","Graded readers for extensive reading","다독에 추천하는 책","推荐多读的书"), T("入門〜初級","Beginner","입문〜초급","入门〜初级"), [
   dict(t="レベル別日本語多読ライブラリー レベル1", en="Japanese Graded Readers Level 1", tags=[BEG,AUDIO], isbn="9784866398969", u=dp("4866398965"),
        d=T("日本語のレベルに合わせて、気軽に楽しく読める読みものシリーズ。入門から中級まで5つのレベルがあります。","Easy, fun readers matched to your level. Five levels from beginner to intermediate.","일본어 레벨에 맞춰 가볍고 즐겁게 읽을 수 있는 시리즈. 입문부터 중급까지 5단계가 있어요.","按日语水平分级、轻松愉快阅读的读物系列，从入门到中级共5个级别。")),
   dict(t="にほんご多読ブックス", en="Japanese Graded Readers (Taishukan)", tags=[T("入門〜中級","Beginner–Intermediate","입문〜중급","入门〜中级"),T("セット","Box set","세트","套装")], q="にほんご多読ブックス", u=sr("にほんご多読ブックス"),
