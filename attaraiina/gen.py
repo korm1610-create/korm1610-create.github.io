@@ -10,7 +10,8 @@ def rk(url):
     q = urllib.parse.quote(url, safe="")
     return f"https://hb.afl.rakuten.co.jp/hgc/{RID}/?pc={q}&m={q}"
 def rk_q(q): return rk("https://books.rakuten.co.jp/search?sitem=" + urllib.parse.quote(q))
-def cover(i): return f"https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/{i[-4:]}/{i}.jpg?_ex=240x240"
+IMGX = {"9784789018319":"_1_3","9784789018326":"_1_3","9784757442986":"_1_6","9784794608215":"_1_5","9784757444737":"_1_6","9784794995568":"_1_4"}
+def cover(i): return f"https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/{i[-4:]}/{i}{IMGX.get(i,'')}.jpg?_ex=240x240"
 def T(ja, en, ko, zh): return {"ja": ja, "en": en, "ko": ko, "zh": zh}
 def L(d):
     if isinstance(d, str): return d
