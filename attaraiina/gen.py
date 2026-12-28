@@ -171,7 +171,7 @@ HON = [
   dict(t="げんき多読ブックス", en="GENKI Japanese Readers", tags=[BEG], q="げんき多読ブックス", u=sr("げんき多読ブックス"),
        d=T("げんきで習った文法や単語で読める読みもの。教科書のあとに読むのにぴったり。","Readers using the grammar and words from GENKI. Perfect after the textbook.","겐키에서 배운 문법과 단어로 읽을 수 있는 읽을거리. 교과서 다음에 읽기 딱 좋아요.","用GENKI学过的语法和单词就能读懂的读物，学完课本后读正合适。")),
  ]),
- (T("日本の文化を知る本","Books about Japanese culture","일본 문화를 알 수 있는 책","了解日本文化的书"), "", [
+ (T("日本文化","Japanese culture","일본 문화","日本文化"), "", [
   dict(t=T("日本の文化・生活をやさしく紹介する本","Easy books on Japanese culture & life","일본 문화・생활을 쉽게 소개하는 책","简单介绍日本文化和生活的书"), tags=[T("文化","Culture","문화","文化")],
        q="日本文化 紹介 本 やさしい日本語", u=sr("日本文化 紹介 本 やさしい日本語"),
        d=T("日本の行事や生活の習慣など、日本の文化を知りたい人向けの本を探せます。","Find books on Japanese festivals, customs and daily life.","일본의 행사와 생활 습관 등 일본 문화를 알고 싶은 사람을 위한 책을 찾을 수 있어요.","可查找介绍日本节日、生活习惯等日本文化的书。")),
