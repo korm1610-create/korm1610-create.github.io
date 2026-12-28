@@ -2,7 +2,7 @@ import os, urllib.parse
 TAG = "rinastudio-22"
 RID = "5b93878f.dbe04aea.5b938790.4376833f"
 def rk(url): q=urllib.parse.quote(url,safe=""); return f"https://hb.afl.rakuten.co.jp/hgc/{RID}/?pc={q}&m={q}"
-def rk_isbn(i): return rk(f"https://books.rakuten.co.jp/search?isbnJan={i}")
+def rk_isbn(i): return rk(f"https://books.rakuten.co.jp/search?sitem={i}")
 def rk_q(q): return rk("https://books.rakuten.co.jp/search?sitem="+urllib.parse.quote(q))
 def cover(i): return f"https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/{i[-4:]}/{i}.jpg?_ex=240x240"
 def dp(i10): return f"https://www.amazon.co.jp/dp/{i10}?tag={TAG}"
