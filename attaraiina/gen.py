@@ -10,7 +10,7 @@ def rk(url):
     q = urllib.parse.quote(url, safe="")
     return f"https://hb.afl.rakuten.co.jp/hgc/{RID}/?pc={q}&m={q}"
 def rk_q(q): return rk("https://books.rakuten.co.jp/search?sitem=" + urllib.parse.quote(q))
-IMGX = {"9784789018319":"_1_3","9784789018326":"_1_3","9784757442986":"_1_6","9784794608215":"_1_5","9784757444737":"_1_6","9784794995568":"_1_4"}
+IMGX = {"9784874245507":"_1_3","9784874245620":"_1_3","9784789018319":"_1_3","9784789018326":"_1_3","9784757442986":"_1_6","9784794608215":"_1_5","9784757444737":"_1_6","9784794995568":"_1_4"}
 def cover(i): return f"https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/{i[-4:]}/{i}{IMGX.get(i,'')}.jpg?_ex=240x240"
 def T(ja, en, ko, zh): return {"ja": ja, "en": en, "ko": ko, "zh": zh}
 def L(d):
@@ -131,10 +131,20 @@ KYOZAI = [
     T("げんき I の課ごとの練習問題。教科書とセットで使います。","Exercises for each lesson of GENKI I. Use with the textbook.","겐키 I의 과별 연습 문제. 교과서와 함께 써요.","《GENKI I》各课练习题，与课本配套使用。")),
   B("初級日本語 げんき II［第3版］","GENKI II (3rd Edition)","9784789017329",["N4",ENG],
     T("げんき I の続き。初級の文法をひととおり学べます。","The sequel to GENKI I. Covers the rest of beginner grammar.","겐키 I의 다음 권. 초급 문법을 모두 배울 수 있어요.","《GENKI I》续篇，学完全部初级语法。")),
+  B("初級日本語 げんき II ワークブック［第3版］","GENKI II Workbook (3rd Edition)","9784789017336",["N4",DRILL],
+    T("げんき II の課ごとの練習問題。","Exercises for each lesson of GENKI II.","겐키 II의 과별 연습 문제.","《GENKI II》各课练习题。")),
   B("みんなの日本語 初級I 第2版 本冊","Minna no Nihongo Elementary I (2nd Edition)","9784883196036",["N5",CLASS],
     T("日本の日本語学校で多く使われている教科書。説明は日本語だけなので、翻訳・文法解説と一緒に使うのがおすすめ。","Widely used at schools in Japan. All in Japanese, so use it with the translation & grammar notes.","일본의 일본어 학교에서 많이 쓰는 교과서. 일본어로만 되어 있어서 번역・문법 해설과 함께 쓰는 걸 추천해요.","日本的日语学校常用教材。书中只有日语，建议搭配翻译・语法解说使用。")),
+  B("みんなの日本語 初級I 第2版 翻訳・文法解説 英語版","Minna no Nihongo I Translation & Grammar Notes (English)","9784883196043",["N5",ENG],
+    T("本冊の単語や文法を英語で確認できる副教材。本冊とセットで。","Check the main text's words and grammar in English. Use with the main text.","본책의 단어와 문법을 영어로 확인하는 부교재. 본책과 함께.","用英语确认课本单词和语法的辅助教材，与课本配套使用。")),
+  B("みんなの日本語 初級II 第2版 本冊","Minna no Nihongo Elementary II (2nd Edition)","9784883196463",["N4",CLASS],
+    T("初級Iの続き。初級の後半の文法を学べます。","The sequel to Elementary I, covering the second half of beginner grammar.","초급I의 다음 권. 초급 후반 문법을 배워요.","初级I续篇，学习初级后半部分语法。")),
+  B("みんなの日本語 初級II 第2版 翻訳・文法解説 英語版","Minna no Nihongo II Translation & Grammar Notes (English)","9784883196647",["N4",ENG],
+    T("初級IIの単語や文法を英語で確認できる副教材。","English notes for the words and grammar of Elementary II.","초급II의 단어와 문법을 영어로 확인하는 부교재.","用英语确认初级II单词和语法的辅助教材。")),
   B("できる日本語 初級 本冊【第2版】","Dekiru Nihongo Elementary (2nd Edition)","9784757442658",["N5〜N4",CLASS],
     T("「できること」を目標に、場面の中で話す力をのばす教科書。","A can-do based textbook that builds speaking skills in real situations.","'할 수 있는 것'을 목표로 장면 속에서 말하기 실력을 키우는 교과서.","以“能做到的事”为目标，在场景中提高口语能力的教材。")),
+  B("できる日本語 初中級 本冊【第2版】","Dekiru Nihongo Pre-Intermediate (2nd Edition)","9784757442665",["N4〜N3",CLASS],
+    T("「できる日本語 初級」の次のステップ。初級から中級へのかけ橋に。","The next step after Dekiru Nihongo Elementary, bridging to intermediate.","'데키루 니혼고 초급' 다음 단계. 초급에서 중급으로 가는 다리.","《Dekiru Nihongo 初级》的下一步，连接初级和中级。")),
   B("まるごと 日本のことばと文化 入門 A1 りかい","Marugoto Starter A1 (Rikai)","9784384057539",["A1",CULT],
     T("国際交流基金の教科書。ことばの知識と日本の文化をいっしょに学べます。","By the Japan Foundation. Learn language knowledge together with Japanese culture.","국제교류기금의 교과서. 언어 지식과 일본 문화를 함께 배울 수 있어요.","国际交流基金编写，语言知识与日本文化一起学。")),
   B("まるごと 日本のことばと文化 入門 A1 かつどう","Marugoto Starter A1 (Katsudoo)","9784384057522",["A1",CLASS],
