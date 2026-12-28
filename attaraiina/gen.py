@@ -186,6 +186,30 @@ KYOZAI = [
   B("TRY！日本語能力試験N3［改訂版］","TRY! JLPT N3 (Revised)","9784866396668",["N3",AUDIO],
     T("文法を、会話や文章の中で使いながら身につけられる問題集。","Learn grammar by using it in conversations and texts.","문법을 회화와 글 속에서 쓰면서 익히는 문제집.","在会话和文章中运用语法、加以掌握的习题集。")),
  ]),
+ (T("中級の教科書","Intermediate textbooks","중급 교과서","中级教材"), "N3〜N2", [
+  B("4技能でひろがる 中級日本語カルテット I","QUARTET: Intermediate Japanese I","9784789016957",["N3",ENG],
+    T("初級が終わった人のための中級総合教材。読む・書く・話す・聞くの4技能をN3レベルからバランスよく伸ばせます。","A comprehensive intermediate textbook for those who finished beginner level. Build reading, writing, speaking and listening together from N3.","초급을 마친 사람을 위한 중급 종합 교재. 읽기・쓰기・말하기・듣기 4가지 능력을 N3 레벨부터 균형 있게 키울 수 있어요.","适合初级毕业者的中级综合教材。从N3水平开始均衡提高读写听说四项技能。")),
+  B("中級日本語 とびら I","TOBIRA I: Intermediate Japanese","9784801110182",["N3〜N2",ENG],
+    T("ロングセラーの中級日本語教材「とびら」の前半（中級前半）。日本の地理・文化などのテーマで読む・話す力を伸ばします。","The first half of the long-selling textbook Tobira. Build reading and speaking skills through themes on Japanese geography and culture.","스테디셀러 중급 교재 '토비라'의 전반부(중급 전반). 일본의 지리・문화 등 주제로 읽기・말하기 실력을 키워요.","畅销中级教材《Tobira》的前半部分（中级前半）。通过日本地理、文化等主题提升读写口语能力。")),
+  B("TRY！日本語能力試験N2［改訂版］","TRY! JLPT N2 (Revised)","9784872179033",["N2",AUDIO],
+    T("会話や文章の中で文法を使いながら身につけられる、N2対策の定番問題集。","A standard N2 prep workbook that builds grammar through conversations and texts.","회화와 글 속에서 문법을 쓰면서 익히는 N2 대비 대표 문제집.","在会话和文章中运用语法、加以掌握的N2备考经典习题集。")),
+  B("日本語総まとめ N2 文法［増補改訂版］","Nihongo So-matome N2 Grammar","9784866395067",["N2",DAY2],
+    T("1日2ページで、N2の文法を少しずつ学べる定番シリーズ。","Learn N2 grammar two pages a day with this popular series.","하루 2쪽씩 N2 문법을 조금씩 배우는 인기 시리즈.","每天2页，循序渐进学习N2语法的热门系列。")),
+  B("日本語総まとめ N2 語彙［増補改訂版］","Nihongo So-matome N2 Vocabulary","9784866395005",["N2",DAY2],
+    T("N2によく出る単語を、場面ごとにまとめて覚えられます。","Common N2 words grouped by situation.","N2에 자주 나오는 단어를 장면별로 정리해서 외워요.","按场景整理N2常考单词。")),
+  B("新完全マスター文法 日本語能力試験N2","Shin Kanzen Master N2 Grammar","9784883195657",["N2",EXAM],
+    T("N2の重要文法形式をしっかり学べる、JLPT対策の定番シリーズ。","A standard JLPT series for mastering key N2 grammar patterns.","N2 중요 문법 형식을 탄탄히 배우는 JLPT 대비 대표 시리즈.","系统学习N2重点语法的JLPT备考经典系列。")),
+ ]),
+ (T("上級の教科書","Advanced textbooks","고급 교과서","高级教材"), "N2〜N1", [
+  B("上級へのとびら コンテンツとマルチメディアで学ぶ日本語","TOBIRA: Gateway to Advanced Japanese","9784874244470",["N2〜N1",CLASS],
+    T("中級から上級への橋渡しとなる、ロングセラーの総合教材。日本や日本人についての幅広い知識を、読む・書く・話す・聞くを通して深めます。","A long-selling textbook bridging intermediate to advanced. Deepen knowledge about Japan through reading, writing, speaking and listening.","중급에서 상급으로 이어주는 스테디셀러 종합 교재. 일본에 대한 폭넓은 지식을 읽기・쓰기・말하기・듣기로 깊이 있게 배워요.","连接中级与高级的畅销综合教材。通过读写听说深入了解日本的方方面面。")),
+  B("TRY！日本語能力試験N1","TRY! JLPT N1","9784872179040",["N1",AUDIO],
+    T("新聞記事やビジネス会話など、実用的な文章を通してN1の文法を学べる問題集。","Learn N1 grammar through practical texts like newspaper articles and business conversations.","신문 기사와 비즈니스 회화 등 실용적인 글을 통해 N1 문법을 배우는 문제집.","通过报纸文章、商务会话等实用文章学习N1语法的习题集。")),
+  B("日本語総まとめ N1 漢字［増補改訂版］","Nihongo So-matome N1 Kanji","9784866395104",["N1",DAY2],
+    T("N1の漢字を、1日2ページで少しずつ学べます。","Learn N1 kanji two pages a day.","N1 한자를 하루 2쪽씩 조금씩 배워요.","每天2页，循序渐进学习N1汉字。")),
+  B("新完全マスター文法 日本語能力試験N1","Shin Kanzen Master N1 Grammar","9784883195640",["N1",EXAM],
+    T("N1の文法を、充実した解説と練習問題でしっかり固められる定番シリーズ。","A standard series for solidifying N1 grammar with thorough explanations and practice.","N1 문법을 충실한 해설과 연습 문제로 탄탄히 다지는 대표 시리즈.","通过详尽讲解和练习题打牢N1语法的经典系列。")),
+ ]),
 ]
 
 HON = [
